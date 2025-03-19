@@ -3,8 +3,10 @@ This is the cog guide for the ``calendarsync`` cog. This guide contains the coll
 ## About this cog:
 Syncs Discord scheduled events to a Google Calendar
 
+## Install dependencies
+**`[p]pipinstall google-api-python-client google-auth-httplib2 google-auth-oauthlib pytz google.api_core`**
+
 ## Commands:
-**`[p]pipinstall google-api-python-client google-auth-httplib2 google-auth-oauthlib pytz google.api_core`** - Install dependencies
 
 **`[p]calendarset setcalendar <your_calendar_id>`** - Set Google Calendar ID
 
