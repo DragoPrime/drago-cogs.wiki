@@ -1,4 +1,4 @@
-[Cogs](https://github.com/DragoPrime/drago-cogs/wiki)
+[**Cogs:**](https://github.com/DragoPrime/drago-cogs/wiki)
 * [BenchmarkLeaderboard](https://github.com/DragoPrime/drago-cogs/wiki/BenchmarkLeaderboard)
 * [Calendar Sync](https://github.com/DragoPrime/drago-cogs/wiki/Calendar-Sync)
 * [Inara](https://github.com/DragoPrime/drago-cogs/wiki/Inara)
