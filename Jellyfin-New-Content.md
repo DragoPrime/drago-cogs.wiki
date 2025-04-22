@@ -20,4 +20,6 @@ Monitors and announces new movies and TV shows added to a Jellyfin server.
 
 **`[p]newcontent check`** - Manually trigger a check for new content
 
-**`[p]newcontent reset`** - Reset the last check timestamp
+**`[p]newcontent reset`** - Reset the last check timestamp (spams the channel with all content)
+
+**`[p]newcontent forceinit`** - Reset the last check timestamp without spamming the channel
