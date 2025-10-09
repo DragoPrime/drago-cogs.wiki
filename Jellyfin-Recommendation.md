@@ -6,28 +6,28 @@ Note: This cog has the announces in romanian language. If you want to use it, fo
 Recommend a title from Jellyfin every Monday at 06:00 PM.
 
 ## Commands:
-Pentru Anime:
+**Pentru Anime:**
 
-.recomanda anime - Generează recomandare
-.animerecseturl <URL> - Setează serverul Jellyfin
-.animerecsetapi <API_KEY> - Setează API key Jellyfin
-.animerecsettmdbapi <API_KEY> - Setează API key TMDb
-.setanimerecommendationchannel <#CANAL> - Setează canalul
-.showanimesecsettings - Arată setările
+.recomanda anime - Generează recomandare<br>
+.animerecseturl <URL> - Setează serverul Jellyfin<br>
+.animerecsetapi <API_KEY> - Setează API key Jellyfin<br>
+.animerecsettmdbapi <API_KEY> - Setează API key TMDb<br>
+.setanimerecommendationchannel <#CANAL> - Setează canalul<br>
+.showanimesecsettings - Arată setările<br>
 
-Pentru Porn:
+**Pentru Porn:**
 
-.recomanda porn - Generează recomandare
-.pornrecseturl <URL> - Setează serverul Jellyfin
-.pornrecsetapi <API_KEY> - Setează API key Jellyfin
-.pornrecsettmdbapi <API_KEY> - Setează API key TMDb
-.setpornrecommendationchannel <#CANAL> - Setează canalul
-.showpornrecsettings - Arată setările
+.recomanda porn - Generează recomandare<br>
+.pornrecseturl <URL> - Setează serverul Jellyfin<br>
+.pornrecsetapi <API_KEY> - Setează API key Jellyfin<br>
+.pornrecsettmdbapi <API_KEY> - Setează API key TMDb<br>
+.setpornrecommendationchannel <#CANAL> - Setează canalul<br>
+.showpornrecsettings - Arată setările<br>
 
-✨ Caracteristici:
+**Caracteristici:**
 
-Servere separate pentru anime și porn
-Canale separate pentru fiecare tip
-Recomandări automate în fiecare luni la 18:00 pentru ambele (dacă sunt configurate)
-Culori diferite: Albastru pentru anime, Roșu pentru porn
-Command group - .recomanda cu subcomandări anime și porn
+Servere separate pentru anime și porn<br>
+Canale separate pentru fiecare tip<br>
+Recomandări automate în fiecare luni la 18:00 pentru ambele (dacă sunt configurate)<br>
+Culori diferite: Albastru pentru anime, Roșu pentru porn<br>
+Command group - .recomanda cu subcomandări anime și porn<br>
