@@ -6,14 +6,28 @@ Note: This cog has the announces in romanian language. If you want to use it, fo
 Recommend a title from Jellyfin every Monday at 06:00 PM.
 
 ## Commands:
-**`[p]recseturl https://your.jellyfin.server`** - Set Jellyfin server URL
+Pentru Anime:
 
-**`[p]recsetapi your_api_key`** - Set Jellyfin API key
+.recomanda anime - Generează recomandare
+.animerecseturl <URL> - Setează serverul Jellyfin
+.animerecsetapi <API_KEY> - Setează API key Jellyfin
+.animerecsettmdbapi <API_KEY> - Setează API key TMDb
+.setanimerecommendationchannel <#CANAL> - Setează canalul
+.showanimesecsettings - Arată setările
 
-**`[p]recsettmdbapi TDB_api_key`** - Set TMDB API key (for thumbnail)
+Pentru Porn:
 
-**`[p]setrecommendationchannel [#channel]`** - Set channel for recommendations
+.recomanda porn - Generează recomandare
+.pornrecseturl <URL> - Setează serverul Jellyfin
+.pornrecsetapi <API_KEY> - Setează API key Jellyfin
+.pornrecsettmdbapi <API_KEY> - Setează API key TMDb
+.setpornrecommendationchannel <#CANAL> - Setează canalul
+.showpornrecsettings - Arată setările
 
-**`[p]showrecsettings`** - View current settings
+✨ Caracteristici:
 
-**`[p]recomanda`** - Manually trigger the recommendation
+Servere separate pentru anime și porn
+Canale separate pentru fiecare tip
+Recomandări automate în fiecare luni la 18:00 pentru ambele (dacă sunt configurate)
+Culori diferite: Albastru pentru anime, Roșu pentru porn
+Command group - .recomanda cu subcomandări anime și porn
