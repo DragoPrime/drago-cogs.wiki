@@ -13,6 +13,7 @@ Recommend a title from Jellyfin every Monday at 06:00 PM.
 .animerecsetapi <API_KEY> - Setează API key Jellyfin<br>
 .animerecsettmdbapi <API_KEY> - Setează API key TMDb<br>
 .setanimerecommendationchannel <#CANAL> - Setează canalul<br>
+.setanimeservername <nume> - Setează numele serverului anime<br>
 .showanimesecsettings - Arată setările<br>
 
 **Pentru Porn:**
@@ -22,6 +23,7 @@ Recommend a title from Jellyfin every Monday at 06:00 PM.
 .pornrecsetapi <API_KEY> - Setează API key Jellyfin<br>
 .pornrecsettmdbapi <API_KEY> - Setează API key TMDb<br>
 .setpornrecommendationchannel <#CANAL> - Setează canalul<br>
+.setpornservername <nume> - Setează numele serverului porn<br>
 .showpornrecsettings - Arată setările<br>
 
 **Caracteristici:**
