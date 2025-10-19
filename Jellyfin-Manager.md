@@ -6,17 +6,17 @@ Monitors Jellyfin users and notifies when they have been inactive for 30 and 60 
 ## Commands:
 Pentru administratori:
 
-**`.server addserver <nume_server> <url> <admin_user> <admin_password> [@rol]`**
-**`.server removeserver <nume_server>`**
-**`.server listservers (acum arată și rolurile)`**
-**`.server setrole <nume_server> @rol`**
-**`.server removerole <nume_server>`**
+**`.server addserver <nume_server> <url> <admin_user> <admin_password> [@rol]`**<br>
+**`.server removeserver <nume_server>`**<br>
+**`.server listservers (acum arată și rolurile)`**<br>
+**`.server setrole <nume_server> @rol`**<br>
+**`.server removerole <nume_server>`**<br>
 
 Pentru managerii serverului:
 
-**`.server enable/disable`**
+**`.server enable/disable`**<br>
 
 Pentru utilizatori:
 
-**`.creeaza <nume_server> <nume_utilizator> <parola> (acum atribuie și rol)`**
-**`.utilizator <@utilizator_discord sau nume_jellyfin>`**
+**`.creeaza <nume_server> <nume_utilizator> <parola> (acum atribuie și rol)`**<br>
+**`.utilizator <@utilizator_discord sau nume_jellyfin>`**<br>
