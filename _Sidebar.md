@@ -5,3 +5,4 @@
 * [Jellyfin Recommendation](https://github.com/DragoPrime/drago-cogs/wiki/Jellyfin-Recommendation)
 * [Jellyfin Search](https://github.com/DragoPrime/drago-cogs/wiki/Jellyfin-Search)
 * [Jellyfin Monitor](https://github.com/DragoPrime/drago-cogs/wiki/Jellyfin-Monitor)
+* [Jellyfin Manager](https://github.com/DragoPrime/drago-cogs/wiki/Jellyfin-Manager)
